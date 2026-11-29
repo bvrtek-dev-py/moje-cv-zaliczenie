@@ -1,0 +1,38 @@
+{
+  "name": "Adam Nowak",
+  "role": "Software Architect",
+  "summary": "Architekt oprogramowania z ponad 12-letnim doświadczeniem w projektowaniu systemów rozproszonych dla logistyki, finansów i handlu elektronicznego. Łączy architekturę Java z praktycznym wdrażaniem platform opartych na AWS i Kubernetes.",
+  "specialties": ["Java", "Microservices", "Kubernetes", "AWS"],
+  "profileUrl": "https://github.com/",
+  "sections": [
+    {
+      "id": "experience",
+      "title": "Doświadczenie",
+      "items": [
+        {"title": "2022–obecnie | Software Architect — Nova Logistics", "description": "Zaprojektował architekturę platformy obsługi przesyłek dla firmy kurierskiej: mikroserwisy Java i Spring Boot, komunikację przez Kafka oraz wdrożenia na Kubernetes w AWS. Prowadził decyzje architektoniczne, przeglądy projektów i współpracę z zespołami produktowymi."},
+        {"title": "2019–2022 | Lead Java Developer — Meridian Payments", "description": "Rozwijał system przetwarzania płatności, wydzielał usługi z monolitu i projektował bezpieczne API. Wprowadził automatyczne testy, potoki CI/CD oraz obserwowalność usług; wspierał i mentorował programistów."},
+        {"title": "2016–2019 | Senior Java Developer — Atlas Commerce", "description": "Budował usługi katalogu produktów i zamówień dla platformy e-commerce. Projektował integracje z magazynem i dostawcami płatności oraz usprawniał zapytania PostgreSQL i procesy asynchroniczne."},
+        {"title": "2013–2016 | Java Developer — Northstar Software", "description": "Tworzył aplikacje biznesowe dla klientów korporacyjnych, implementował REST API i integracje oraz uczestniczył w testowaniu i utrzymaniu systemów produkcyjnych."}
+      ]
+    },
+    {
+      "id": "education",
+      "title": "Wykształcenie",
+      "items": [
+        {"title": "2011–2013 | Informatyka, studia magisterskie", "description": "Akademia Technologii Cyfrowych"},
+        {"title": "2008–2011 | Informatyka, studia inżynierskie", "description": "Akademia Technologii Cyfrowych"}
+      ]
+    },
+    {
+      "id": "skills",
+      "title": "Umiejętności",
+      "items": [
+        {"title": "Architektura", "description": "Mikroserwisy, systemy zdarzeniowe, DDD, projektowanie API i integracje."},
+        {"title": "Backend", "description": "Java, Spring Boot, Spring Cloud, Hibernate, REST i Apache Kafka."},
+        {"title": "Chmura i infrastruktura", "description": "AWS, Kubernetes, Docker, Terraform i CI/CD."},
+        {"title": "Dane i jakość", "description": "PostgreSQL, Redis, testy automatyczne i obserwowalność."},
+        {"title": "Przywództwo", "description": "Decyzje architektoniczne, mentoring i współpraca z biznesem."}
+      ]
+    }
+  ]
+}

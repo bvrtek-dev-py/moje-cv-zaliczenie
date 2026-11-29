@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Dynamiczne CV — Software Architect</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <main class="cv">
+    <header class="intro">
+      <p class="eyebrow">Curriculum vitae <span> / Architecture &amp; engineering</span></p>
+      <h1 id="name">CV</h1>
+      <p class="role" id="role"></p>
+      <p class="summary" id="summary"></p>
+      <p class="specialties" id="specialties"></p>
+      <p id="profile" hidden>Profil: <a id="profile-link" href="https://github.com/">GitHub</a></p>
+      <p class="note">Uwaga: wszystkie dane w tym CV są fikcyjne.</p>
+      <div class="controls" id="controls" hidden>
+        <button id="theme-toggle" type="button" aria-pressed="false">Włącz ciemny motyw</button>
+        <button id="skills-toggle" type="button" aria-expanded="true" aria-controls="skills" hidden>Ukryj umiejętności</button>
+      </div>
+    </header>
+
+    <p id="status" role="status" aria-live="polite" hidden>Ładowanie CV…</p>
+    <div class="sections" id="sections"></div>
+    <noscript>Włącz JavaScript, aby załadować dane CV.</noscript>
+  </main>
+</body>
+</html>
